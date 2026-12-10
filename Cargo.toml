@@ -9,7 +9,7 @@ edition = "2021"
 keywords = ["serde", "serialization", "no_std", "bytes"]
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/serde-rs/bytes"
-rust-version = "1.68"
+rust-version = "1.71"
 
 [features]
 default = ["std"]
